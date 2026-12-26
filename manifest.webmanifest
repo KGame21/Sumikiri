@@ -1,0 +1,11 @@
+{
+  "name": "墨斬 すみきり", "short_name": "墨斬", "lang": "ja",
+  "description": "水墨画の世界を斬り進む剣戟アクション",
+  "start_url": "./index.html", "scope": "./", "display": "fullscreen", "orientation": "any",
+  "background_color": "#ece3cf", "theme_color": "#ece3cf",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
